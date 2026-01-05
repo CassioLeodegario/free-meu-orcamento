@@ -1,0 +1,51 @@
+.pdfWrapper {
+  width: 21cm;
+  height: 25cm;
+  border-radius: 10px;
+}
+
+.pdfRefWrapper {
+  background: white;
+  width: 22cm;
+  max-height: 29cm;
+  border-radius: 10px;
+}
+
+.page {
+  background: white;
+  min-height: 28cm;
+
+  padding: 20px;
+
+  img {
+      display: flex;
+      flex-direction: column;
+      float: left;
+      width: 90px;
+      height: 90px;
+  }
+
+  header {
+      display: flex;
+      flex-direction: column;
+      float: right;
+
+      h2 {
+          margin-left: auto;
+          margin-right: 0;
+          font-size: 32px;
+      }
+
+      section {
+          margin-top: 15px;
+          display: flex;
+          flex-direction: column;
+
+          span {
+              display: flex;
+              flex-direction: row;
+              justify-content: space-between;
+          }
+      }
+  }
+}

@@ -1,0 +1,55 @@
+ now, I want to make the orcamentos page list orcamentos for a given user,  that is stored in supabase, the orcamentos table in supabase is called orcamento and the schema is like this: id: uuid, created_at:   
+ timestamp, orcamento: json and user_id: uuid (foreign key)  an orcamento json may look like this:
+
+{
+  "id": "orc-1001",
+  "numero": 123456,
+  "status": "pendente",
+  "dataEmissao": "2025-08-24",
+  "dataValidade": "2025-09-07",
+  "emissor": {
+    "nome": "Minha Empresa LTDA",
+    "email": "contato@minhaempresa.com",
+    "cpfCnpj": "12.345.678/0001-99",
+    "telefone": "(11) 98765-4321",
+    "endereco": "Rua Exemplo, 123 - São Paulo/SP",
+    "logoUrl": "/uploads/logo.png"
+  },
+  "cliente": {
+    "nome": "Cliente XPTO",
+    "email": "cliente@xpto.com",
+    "cpfCnpj": "987.654.321-00",
+    "telefone": "(11) 99999-8888",
+    "endereco": "Av. Central, 456 - Rio de Janeiro/RJ"
+  },
+  "itens": [
+    {
+      "id": "item-1",
+      "produto": "Desenvolvimento de Landing Page",
+      "unidadeMedida": "serviço",
+      "quantidade": 1,
+      "precoUnitario": 1500.00,
+      "subtotal": 1500.00
+    },
+    {
+      "id": "item-2",
+      "produto": "Hospedagem Mensal",
+      "unidadeMedida": "mês",
+      "quantidade": 12,
+      "precoUnitario": 50.00,
+      "subtotal": 600.00
+    },
+    {
+      "id": "item-3",
+      "produto": "Consultoria Técnica",
+      "unidadeMedida": "hora",
+      "quantidade": 10,
+      "precoUnitario": 120.00,
+      "subtotal": 1200.00
+    }
+  ],
+  "observacoes": "Pagamento via PIX em até 5 dias úteis após aceite.",
+  "desconto": 100.00,
+  "subtotal": 3300.00,
+  "total": 3200.00
+}
